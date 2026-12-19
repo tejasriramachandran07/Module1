@@ -16,11 +16,8 @@ print('a')
 
 ## Output
 
-```
-T
-a
-```
-
-![Question-3 Output](Screenshots/Question-3.png)
+![Question-3 Output](screenshots/Question-3.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

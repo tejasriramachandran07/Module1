@@ -17,11 +17,8 @@ print(men_stepped_on_the_moon)
 
 ## Output
 
-```
-Enter a string: Hello Python
-Hello Python
-```
-
-![Question-5 Output](Screenshots/Question-5.png)
+![Question-5 Output](screenshots/Question-5.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

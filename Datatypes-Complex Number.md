@@ -14,26 +14,20 @@ To write a Python program that reads two integers, creates a complex number usin
 ## 💻 Program
 
 ```python
-a = int(input("Enter the real part: "))
-b = int(input("Enter the imaginary part: "))
-
+a = int(input("Enter real part: "))
+b = int(input("Enter imaginary part: "))
 x = complex(a, b)
-
 print("Complex number:", x)
 print("Real part:", x.real)
 print("Imaginary part:", x.imag)
 ```
 
+Add Code Here
+
 ## Output
 
-```
-Enter the real part: 3
-Enter the imaginary part: 4
-Complex number: (3+4j)
-Real part: 3.0
-Imaginary part: 4.0
-```
-
-![Question-4 Output](Screenshots/Question-4.png)
+![Question-4 Output](screenshots/Question-4.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

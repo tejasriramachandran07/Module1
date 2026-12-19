@@ -28,15 +28,12 @@ print("c:", c)
 print("d:", d)
 ```
 
+Add Code here
+
 ## Output
 
-```
-a is False
-b is True
-c: 2
-d: 9
-```
-
-![Question-2 Output](Screenshots/Question-2.png)
+![Question-2 Output](screenshots/Question-2.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

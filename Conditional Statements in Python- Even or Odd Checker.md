@@ -15,7 +15,6 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ```python
 a = int(input("Enter a number: "))
-
 if a % 2 == 0:
     print("EVEN")
 else:
@@ -24,11 +23,8 @@ else:
 
 ## Output
 
-```
-Enter a number: 7
-ODD
-```
-
-![Question-1 Output](Screenshots/Question-1.png)
+![Question-1 Output](screenshots/Question-1.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.
